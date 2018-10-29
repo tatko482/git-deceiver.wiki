@@ -1,6 +1,7 @@
 ### Requirements
 * Java 8
-* Git
+* Git (Optional)
+* Gradle
 
 ### Instructions
 * Download or clone project
